@@ -1,0 +1,47 @@
+{
+  "billing_payment_failed": {
+    "team": "billing-support",
+    "priority": "high",
+    "description": "Payment failed during plan upgrade or checkout."
+  },
+  "billing_duplicate_charges": {
+    "team": "billing-support",
+    "priority": "critical",
+    "description": "Multiple charges reported for the same upgrade or transaction."
+  },
+  "billing_refund_request": {
+    "team": "billing-support",
+    "priority": "high",
+    "description": "Customer is requesting a refund or reversal."
+  },
+  "infra_login_error_500": {
+    "team": "infra-oncall",
+    "priority": "critical",
+    "description": "Server-side 500 errors preventing users from logging in."
+  },
+  "infra_region_outage_suspected": {
+    "team": "infra-oncall",
+    "priority": "critical",
+    "description": "Possible region-specific outage affecting multiple users."
+  },
+  "enterprise_sla_breach_risk": {
+    "team": "enterprise-support",
+    "priority": "critical",
+    "description": "Enterprise customer impacted with potential SLA or revenue risk."
+  },
+  "ui_dark_mode_bug": {
+    "team": "product-support",
+    "priority": "medium",
+    "description": "Bug related to dark mode or theme behavior."
+  },
+  "feature_request_dark_mode_schedule": {
+    "team": "product-support",
+    "priority": "low",
+    "description": "Feature request to add scheduled dark mode."
+  },
+  "general_product_question": {
+    "team": "general-support",
+    "priority": "low",
+    "description": "General questions that can be answered without escalation."
+  }
+}

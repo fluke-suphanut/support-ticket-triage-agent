@@ -1,0 +1,71 @@
+[
+  {
+    "ticket_id": "tkt_001",
+    "customer_id": "cust_001",
+    "scenario": "billing_upgrade_failed_multiple_charges",
+    "messages": [
+      {
+        "timestamp": "2026-02-08T12:00:00Z",
+        "text": "My payment failed when I tried to upgrade to Pro. Can you check what's wrong?"
+      },
+      {
+        "timestamp": "2026-02-08T13:00:00Z",
+        "text": "I tried again with a different card. Now I see TWO pending charges but my account still shows Free plan??"
+      },
+      {
+        "timestamp": "2026-02-08T14:00:00Z",
+        "text": "Okay this is getting ridiculous. Just checked my bank app - I have THREE charges of $29.99 now. None of them refunded. And I STILL don't have Pro access."
+      },
+      {
+        "timestamp": "2026-02-08T15:00:00Z",
+        "text": "HELLO?? Is anyone there??? I need this fixed NOW. I have a presentation in 2 hours and I need the Pro export features. If these charges aren't reversed by end of day I'm disputing all of them with my bank."
+      }
+    ]
+  },
+  {
+    "ticket_id": "tkt_002",
+    "customer_id": "cust_002",
+    "scenario": "enterprise_region_outage_error_500",
+    "messages": [
+      {
+        "timestamp": "2026-02-08T13:00:00Z",
+        "text": "ระบบเข้าไม่ได้ครับ ขึ้น error 500"
+      },
+      {
+        "timestamp": "2026-02-08T13:30:00Z",
+        "text": "ลองหลายเครื่องแล้ว ทั้ง Chrome, Safari, Firefox ผลเหมือนกันหมด เพื่อนร่วมงานก็เข้าไม่ได้เหมือนกัน"
+      },
+      {
+        "timestamp": "2026-02-08T14:15:00Z",
+        "text": "ตอนนี้ลูกค้าโวยเข้ามาเยอะมาก เรามี demo กับลูกค้ารายใหญ่บ่ายนี้ ถ้าระบบไม่กลับมา deal นี้อาจจะหลุด"
+      },
+      {
+        "timestamp": "2026-02-08T15:00:00Z",
+        "text": "เช็ค status.company.com แล้ว บอกว่า all systems operational แต่เราใช้งานไม่ได้จริงๆ ช่วยเช็คให้หน่อยได้ไหมครับ region Asia มีปัญหาหรือเปล่า?"
+      }
+    ]
+  },
+  {
+    "ticket_id": "tkt_003",
+    "customer_id": "cust_003",
+    "scenario": "dark_mode_question_bug_and_feature_request",
+    "messages": [
+      {
+        "timestamp": "2026-02-06T10:00:00Z",
+        "text": "Hey, just wondering if you support dark mode? No rush 😊"
+      },
+      {
+        "timestamp": "2026-02-07T09:00:00Z",
+        "text": "Thanks for the reply! Oh nice, so it's in Settings > Appearance. Found it! But hmm I'm on Pro plan and I only see 'Light' and 'System Default' options. No dark mode toggle?"
+      },
+      {
+        "timestamp": "2026-02-07T12:00:00Z",
+        "text": "Okay so I switched to 'System Default' and my Mac is set to dark mode, but your app still shows light theme. Is this a bug or am I missing something?"
+      },
+      {
+        "timestamp": "2026-02-08T08:30:00Z",
+        "text": "Also random question while I have you - is there a way to schedule dark mode? Like auto-switch at 6pm? Some apps have that. Would be cool if you guys added it 👀"
+      }
+    ]
+  }
+]

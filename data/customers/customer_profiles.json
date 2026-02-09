@@ -1,0 +1,77 @@
+{
+  "cust_001": {
+    "customer_id": "cust_001",
+    "plan": "free",
+    "region": "global",
+    "seats": 1,
+    "tenure_months": 4,
+    "previous_tickets": 0,
+    "account_status": "active",
+    "billing": {
+      "upgrade_attempted": true,
+      "current_plan": "free",
+      "target_plan": "pro",
+      "currency": "USD",
+      "reported_charges": 3,
+      "charge_amount_usd": 29.99,
+      "payment_methods_tried": ["card_ending_4242", "card_ending_1111"]
+    },
+    "usage": {
+      "daily_logins": false,
+      "last_login_days_ago": 1
+    },
+    "flags": {
+      "vip": false,
+      "risk_of_churn": true
+    },
+    "notes": "First-time support contact. User reports multiple pending charges after failed upgrade and urgent deadline."
+  },
+
+  "cust_002": {
+    "customer_id": "cust_002",
+    "plan": "enterprise",
+    "region": "thailand",
+    "seats": 45,
+    "tenure_months": 8,
+    "previous_tickets": 1,
+    "account_status": "active",
+    "billing": {
+      "upgrade_attempted": false,
+      "current_plan": "enterprise",
+      "contract_type": "annual"
+    },
+    "usage": {
+      "daily_logins": true,
+      "active_users_estimate": 30
+    },
+    "flags": {
+      "vip": true,
+      "sla_priority": "high"
+    },
+    "notes": "Enterprise customer in Thailand. First critical outage reported. Possible region-specific incident affecting multiple users."
+  },
+
+  "cust_003": {
+    "customer_id": "cust_003",
+    "plan": "pro",
+    "region": "global",
+    "seats": 1,
+    "tenure_months": 5,
+    "previous_tickets": 0,
+    "account_status": "active",
+    "billing": {
+      "upgrade_attempted": false,
+      "current_plan": "pro",
+      "currency": "USD"
+    },
+    "usage": {
+      "daily_logins": true,
+      "platform": "macOS"
+    },
+    "flags": {
+      "vip": false,
+      "beta_features_enabled": false
+    },
+    "notes": "Active Pro user asking about dark mode availability, possible UI bug, and feature request for scheduled dark mode."
+  }
+}

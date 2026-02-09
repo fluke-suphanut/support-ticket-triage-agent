@@ -1,0 +1,44 @@
+[
+  {
+    "id": "faq_billing_pending_charges",
+    "title": "Why do I see pending charges after a failed upgrade?",
+    "tags": ["billing", "pending charge", "upgrade", "pro", "payment failed"],
+    "answer": "If an upgrade attempt fails, your bank may still show pending charges due to payment authorization. These are usually released automatically within a few days. If you see multiple charges or captured payments, support can investigate and initiate reversals."
+  },
+  {
+    "id": "faq_billing_duplicate_charges",
+    "title": "I was charged multiple times for the same upgrade",
+    "tags": ["billing", "duplicate charge", "refund", "dispute"],
+    "answer": "Multiple charges can occur if retries were made during a payment issue. Please contact support with the amounts and timestamps so we can verify whether they are pending authorizations or completed charges and take appropriate action."
+  },
+  {
+    "id": "faq_error_500_login",
+    "title": "What does error 500 mean when I try to log in?",
+    "tags": ["error 500", "login", "server error", "outage"],
+    "answer": "An HTTP 500 error indicates a server-side issue. This is not caused by your device or browser. If the issue persists across multiple users or locations, our infrastructure team should investigate."
+  },
+  {
+    "id": "faq_region_outage",
+    "title": "Service availability by region",
+    "tags": ["region", "asia", "outage", "availability", "status page"],
+    "answer": "Our status page reflects overall system health, but partial or region-specific incidents may not appear immediately. If users in the same region are affected, please report the region and timeframe to support for further investigation."
+  },
+  {
+    "id": "faq_dark_mode_availability",
+    "title": "Does the app support dark mode?",
+    "tags": ["dark mode", "theme", "appearance", "ui"],
+    "answer": "Dark mode support may depend on your platform, app version, and feature flags. Some users may only see Light or System Default options during phased rollouts."
+  },
+  {
+    "id": "faq_dark_mode_system_default",
+    "title": "System Default theme does not switch to dark mode",
+    "tags": ["dark mode", "system default", "macos", "bug"],
+    "answer": "If your system is set to dark mode but the app remains in light mode, this may be a known issue. Please ensure you are on the latest version and report the behavior to support with your OS and app version."
+  },
+  {
+    "id": "faq_feature_requests",
+    "title": "How do I submit a feature request?",
+    "tags": ["feature request", "feedback", "product"],
+    "answer": "We welcome feature requests! Please share your use case and desired behavior with support. Requests are reviewed by the product team, but timelines cannot be guaranteed."
+  }
+]

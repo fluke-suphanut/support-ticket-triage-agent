@@ -1,0 +1,38 @@
+[
+  {
+    "id": "doc_billing_refunds_and_reversals",
+    "title": "Billing Runbook: Refunds, Reversals, and Duplicate Charges",
+    "tags": ["billing", "refund", "reversal", "duplicate charge", "pending", "dispute"],
+    "body": "When a customer reports multiple charges after an upgrade attempt: (1) Verify account plan status and timestamps. (2) Distinguish pending authorizations vs captured charges with the payment provider. (3) Explain expected release timelines for pending authorizations. (4) If multiple captures exist, escalate to billing specialists for reversals. (5) If the customer has a hard deadline or threatens a dispute, prioritize escalation and provide a clear resolution timeline."
+  },
+  {
+    "id": "doc_payment_upgrade_failures",
+    "title": "Billing: Handling Upgrade Failures",
+    "tags": ["billing", "upgrade", "payment failed", "pro plan"],
+    "body": "Upgrade failures may be caused by card verification issues, network timeouts, or provider errors. Advise the customer not to retry excessively. Collect card type, last four digits, timestamps, and error messages. Ensure no duplicate charges were captured before retrying the upgrade."
+  },
+  {
+    "id": "doc_incident_region_outage_asia",
+    "title": "Incident Runbook: Region-Specific Outages (Asia)",
+    "tags": ["incident", "outage", "asia", "region", "enterprise", "error 500"],
+    "body": "For enterprise customers reporting widespread access issues in Asia: (1) Confirm scope (number of users, browsers, locations). (2) Collect timestamps and error codes. (3) Check internal monitoring and logs for region-specific degradation. (4) Page infra on-call even if the public status page shows all systems operational. (5) Provide frequent updates and an ETA to the customer."
+  },
+  {
+    "id": "doc_enterprise_sla_handling",
+    "title": "Enterprise Support: SLA and Escalation Guidelines",
+    "tags": ["enterprise", "sla", "escalation", "priority"],
+    "body": "Enterprise customers with active SLAs require prioritized handling. For critical issues impacting demos or revenue, escalate immediately to the on-call team. Communicate clearly about impact, mitigation steps, and expected resolution times."
+  },
+  {
+    "id": "doc_dark_mode_feature_flags",
+    "title": "Product: Dark Mode, System Default, and Feature Flags",
+    "tags": ["dark mode", "theme", "feature flag", "system default", "bug"],
+    "body": "Theme options can depend on platform, app version, and feature flags. During phased rollouts, some users may only see Light or System Default. If System Default does not follow OS theme, collect OS version, app version, and reproduction steps, then route to product support as a potential bug."
+  },
+  {
+    "id": "doc_feature_requests_process",
+    "title": "Product: Handling Feature Requests",
+    "tags": ["feature request", "product", "feedback"],
+    "body": "Acknowledge the request positively, capture the use case and desired behavior, and log it to the product feedback system. Set expectations that feature requests are reviewed but not guaranteed. If a related bug exists, track it separately from the request."
+  }
+]
