@@ -1,6 +1,3 @@
-# =========================
-# Python
-# =========================
 __pycache__/
 *.py[cod]
 *.pyo
@@ -9,51 +6,28 @@ __pycache__/
 *.egg-info/
 .eggs/
 
-# =========================
-# Virtual environment
-# =========================
 .venv/
 venv/
 env/
 
-# =========================
-# Environment variables
-# =========================
 .env
 
-# =========================
-# Test / coverage
-# =========================
 .pytest_cache/
 .coverage
 htmlcov/
 
-# =========================
-# Logs
-# =========================
 *.log
 
-# =========================
-# OS / Editor
-# =========================
 .DS_Store
 Thumbs.db
 
-# VS Code
 .vscode/
 
-# PyCharm / IntelliJ
 .idea/
 
-# =========================
-# Build / distribution
-# =========================
 build/
 dist/
 *.whl
 
-# =========================
-# Misc
-# =========================
 *.bak
 *.tmp
