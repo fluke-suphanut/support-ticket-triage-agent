@@ -1,5 +1,9 @@
 # Support Ticket Triage Agent
 
+![Support Ticket Triage Agent banner](docs/banner.png)
+
+Portfolio: https://suphanut.pages.dev
+
 โปรเจกต์นี้เป็น **AI Support Ticket Triage Agent** ในรูปแบบ API  
 มีหน้าที่คัดกรอง (triage) ticket จากลูกค้า วิเคราะห์ความเร่งด่วน เรียกใช้เครื่องมือภายใน และตัดสินใจขั้นตอนถัดไป เช่น การตอบอัตโนมัติ การส่งต่อผู้เชี่ยวชาญ หรือการ escalate ให้มนุษย์ดูแล
 
