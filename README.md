@@ -226,7 +226,7 @@ support-ticket-triage-agent/
 │  └─ core/                # config, logging
 ├─ data/                   # customers, KB, routing, tickets
 ├─ tests/                  # pytest tests
-├─ docs/                   # banner.png, system_prompt.md, writeup.md
+├─ docs/                   # system_prompt.md, writeup.md
 ├─ pytest.ini
 ├─ requirements.txt
 └─ README.md
